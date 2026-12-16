@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "ООП\\ООП.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PaswordManager\\PaswordManager.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

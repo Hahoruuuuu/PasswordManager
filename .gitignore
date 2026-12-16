@@ -1,0 +1,31 @@
+# Visual Studio and build output
+.vs/
+.idea/
+[Bb]in/
+[Oo]bj/
+artifacts/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.log
+
+# Keep local data and credentials out of Git
+passwords.json
+passwords.json.*
+passwords*.bak
+appsettings.Local.json
+secrets.json
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+
+# Archives and OS files
+*.rar
+*.zip
+*.7z
+.DS_Store
+Thumbs.db
